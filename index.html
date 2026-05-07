@@ -341,7 +341,7 @@ class Game {
     this.bullets = [];
     this.t1 = new Tank(85, GAME_Y+85, '#4CAF50', '#2E7D32',
       {up:'KeyW',down:'KeyS',left:'KeyA',right:'KeyD',shoot:'Space'}, '绿色坦克');
-    this.t2 = new Tank(685, GAME_Y+535, '#F44336', '#C62828',
+    this.t2 = new Tank(685, GAME_Y+485, '#F44336', '#C62828',
       {up:'ArrowUp',down:'ArrowDown',left:'ArrowLeft',right:'ArrowRight',shoot:'Enter'}, '红色坦克');
     this.keys = {};
     this.state = 'countdown'; // countdown | playing | round_end | game_over
